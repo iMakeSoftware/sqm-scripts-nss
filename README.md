@@ -19,14 +19,14 @@ Currently only supports nssfq-codel and no traffic classification / marking due 
 
 ### Package Installation
 
-* Download the .ipk package file from the [releases page](https://github.com/rickkdotnet/sqm-scripts-nss/releases/tag/ipk)
+* Download the .ipk package file from the [releases page](https://github.com/iMakeSoftware/sqm-scripts-nss/releases/tag/ipk)
 * Go to the System -> Software menu on your router and upload the .ipk package file
 
 ### Installation via feeds
 
 If you're building OpenWRT yourself, you can add this script to your build with a feed: 
 
-    echo "src-git sqm_scripts_nss https://github.com/rickkdotnet/sqm-scripts-nss.git" >> feeds.conf
+    echo "src-git sqm_scripts_nss https://github.com/iMakeSoftware/sqm-scripts-nss.git" >> feeds.conf
     ./scripts/feeds update
     ./scripts/feeds install sqm-scripts-nss
  
